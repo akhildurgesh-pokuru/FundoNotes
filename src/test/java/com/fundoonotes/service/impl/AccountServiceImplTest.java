@@ -1,5 +1,4 @@
-
-package com.fundoonotes.service;
+package com.fundoonotes.service.impl;
 
 import com.fundoonotes.dto.request.ResetPasswordRequestDto;
 import com.fundoonotes.entity.AccountToken;
@@ -7,7 +6,8 @@ import com.fundoonotes.entity.AccountTokenType;
 import com.fundoonotes.entity.User;
 import com.fundoonotes.repository.AccountTokenRepository;
 import com.fundoonotes.repository.UserRepository;
-import com.fundoonotes.service.impl.AccountServiceImpl;
+import com.fundoonotes.service.AccountTokenService;
+import com.fundoonotes.service.EmailService;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

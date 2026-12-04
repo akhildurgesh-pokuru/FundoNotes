@@ -1,4 +1,4 @@
-package com.fundoonotes.service;
+package com.fundoonotes.service.impl;
 
 import com.fundoonotes.dto.request.NoteRequestDto;
 import com.fundoonotes.dto.response.NoteResponseDto;
@@ -8,7 +8,6 @@ import com.fundoonotes.exception.NoteNotFoundException;
 import com.fundoonotes.repository.LabelRepository;
 import com.fundoonotes.repository.NoteRepository;
 import com.fundoonotes.repository.UserRepository;
-import com.fundoonotes.service.impl.NoteServiceImpl;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

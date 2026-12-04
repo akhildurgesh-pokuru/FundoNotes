@@ -1,4 +1,4 @@
-package com.fundoonotes.service;
+package com.fundoonotes.service.impl;
 
 import com.fundoonotes.dto.request.LabelRequestDto;
 import com.fundoonotes.dto.response.LabelResponseDto;
@@ -7,7 +7,6 @@ import com.fundoonotes.entity.User;
 import com.fundoonotes.repository.LabelRepository;
 import com.fundoonotes.repository.NoteRepository;
 import com.fundoonotes.repository.UserRepository;
-import com.fundoonotes.service.impl.LabelServiceImpl;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

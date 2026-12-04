@@ -1,13 +1,12 @@
-
-package com.fundoonotes.service;
+package com.fundoonotes.service.impl;
 
 import com.fundoonotes.dto.request.UserRegisterRequestDto;
 import com.fundoonotes.dto.response.UserResponseDto;
 import com.fundoonotes.entity.User;
 import com.fundoonotes.exception.UserAlreadyExistsException;
 import com.fundoonotes.repository.UserRepository;
-import com.fundoonotes.service.impl.UserServiceImpl;
 import com.fundoonotes.security.TokenUtil;
+import com.fundoonotes.service.AccountService;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -15,7 +14,6 @@ import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
-import com.fundoonotes.service.AccountService;
 
 import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.ArgumentMatchers.any;
