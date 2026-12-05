@@ -1,0 +1,18 @@
+# Build stage
+FROM maven:3.9.9-eclipse-temurin-17 AS builder
+WORKDIR /build
+COPY fundoo-api-gateway/pom.xml fundoo-api-gateway/pom.xml
+COPY pom.xml pom.xml
+COPY mvnw .
+COPY mvnw.cmd .
+COPY .mvn .mvn
+COPY fundoo-api-gateway/src fundoo-api-gateway/src
+WORKDIR /build/fundoo-api-gateway
+RUN /build/mvnw -DskipTests -q package
+
+# Run stage
+FROM eclipse-temurin:17-jre
+WORKDIR /app
+COPY --from=builder /build/fundoo-api-gateway/target/*.jar app.jar
+EXPOSE 8081
+ENTRYPOINT ["java", "-jar", "app.jar"]

@@ -57,7 +57,8 @@ public class SecurityConfig {
 
                         .requestMatchers(
                                 HttpMethod.GET,
-                                "/api/users/verify-email"
+                                "/api/users/verify-email",
+                                "/api/users/reset-password-page"
                         ).permitAll()
 
                         // Profile and future notes APIs require a valid JWT.

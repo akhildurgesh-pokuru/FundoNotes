@@ -43,10 +43,9 @@ public class EmailService {
 
     public void sendPasswordResetEmail(String email, String token) {
 
-        // This backend API accepts the token in a POST request.
-        // A frontend reset form can later consume the link.
+        // The backend serves an HTML reset form at /api/users/reset-password-page.
         String link = baseUrl
-                + "/reset-password?token="
+                + "/api/users/reset-password-page?token="
                 + token;
 
         SimpleMailMessage message = new SimpleMailMessage();
